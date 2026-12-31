@@ -1,0 +1,15 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html,body{height:100%;overflow:hidden;background:#0b1020;color:#fff;font-family:Georgia,serif}
+.btn{@apply px-5 py-3 rounded-full bg-amber-500 text-black font-bold shadow-lg active:scale-95 transition hover:bg-amber-400}
+.hud-btn{@apply w-9 h-9 sm:w-10 sm:h-10 grid place-items-center rounded-full bg-black/60 backdrop-blur border border-white/35 text-base font-bold active:scale-95}
+.touch{width:clamp(3.4rem,12vw,4.6rem);height:clamp(3.4rem,12vw,4.6rem);@apply rounded-2xl bg-black/55 backdrop-blur border-2 border-white/50 font-black active:bg-amber-500/80 select-none touch-none shrink-0 flex flex-col items-center justify-center gap-0 leading-none text-white shadow-lg}
+.touch-icon{font-size:clamp(1.15rem,4.5vw,1.7rem);line-height:1}
+.touch-label{font-size:clamp(.48rem,1.9vw,.68rem);letter-spacing:.04em;margin-top:2px}
+.touch-atk{width:clamp(4.2rem,15vw,5.6rem)!important;height:clamp(4.2rem,15vw,5.6rem)!important;border-color:#fca5a5!important}
+.game-root{width:100vw;height:100dvh;overflow:hidden;background:#0b1020}
+.game-root:fullscreen{width:100%;height:100%}
+.game-stage{width:min(100vw,calc(100dvh*16/9));aspect-ratio:16/9}
+.game-stage canvas{width:100%!important;height:100%!important;display:block}
+.anim-sprite{display:inline-block;background-size:800% 100%;background-repeat:no-repeat;animation:spritePlay .9s steps(4) infinite}
+@keyframes spritePlay{from{background-position:0% 0}to{background-position:57.14% 0}}
+@media (max-width:520px){.controls-hint{display:none}}

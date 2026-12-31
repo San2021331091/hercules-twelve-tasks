@@ -1,0 +1,12 @@
+name = "hercules-backend"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+# Optional: uncomment + create namespace for persistent progress/leaderboard
+# [[kv_namespaces]]
+# binding = "KV"
+# id = "REPLACE_WITH_KV_ID"
+
+# Optional Workers AI binding for Athena guide
+# [ai]
+# binding = "AI"
